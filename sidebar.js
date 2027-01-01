@@ -4,3 +4,9 @@ function showSidebar() {
 }
 
 showSidebar()
+
+function hideSidebar() {
+    console.log("Sidebar is hidden");
+}
+
+hideSidebar();
